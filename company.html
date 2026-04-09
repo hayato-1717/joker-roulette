@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>会社概要 - JOKER MYSTERY BOUNTY</title>
+<style>
+  :root {
+    --black: #0d0d14;
+    --gold: #c9a84c;
+    --gold-light: #e8d48b;
+    --gold-dark: #8a6f2a;
+    --panel: #111118;
+    --text: #f0ece0;
+    --gray: #333340;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--black);
+    color: var(--text);
+    font-family: 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  .page-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav-bar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+  }
+
+  .nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+  }
+
+  .nav-brand img {
+    width: 36px;
+    filter: invert(1) sepia(1) saturate(3) hue-rotate(15deg) brightness(0.85);
+    mix-blend-mode: lighten;
+  }
+
+  .nav-brand span {
+    font-size: 14px;
+    color: var(--gold);
+    letter-spacing: 4px;
+  }
+
+  .nav-back {
+    padding: 8px 20px;
+    font-size: 13px;
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s;
+    letter-spacing: 2px;
+  }
+  .nav-back:hover { background: var(--gold); color: var(--black); }
+
+  .page-title {
+    font-size: 36px;
+    font-weight: 900;
+    color: var(--gold);
+    text-shadow: 0 0 30px rgba(201,168,76,0.3);
+    letter-spacing: 6px;
+    margin-bottom: 8px;
+  }
+
+  .page-subtitle {
+    font-size: 14px;
+    color: var(--gold-dark);
+    letter-spacing: 8px;
+    margin-bottom: 60px;
+  }
+
+  .info-section {
+    width: 100%;
+    background: var(--panel);
+    border: 1px solid var(--gold-dark);
+    border-radius: 12px;
+    padding: 32px;
+    margin-bottom: 24px;
+  }
+
+  .info-section h2 {
+    font-size: 14px;
+    color: var(--gold);
+    letter-spacing: 4px;
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--gray);
+  }
+
+  .info-table {
+    width: 100%;
+  }
+
+  .info-row {
+    display: flex;
+    padding: 12px 0;
+    border-bottom: 1px solid #1a1a25;
+  }
+  .info-row:last-child { border-bottom: none; }
+
+  .info-label {
+    width: 140px;
+    flex-shrink: 0;
+    font-size: 14px;
+    color: #888;
+    padding-top: 2px;
+  }
+
+  .info-value {
+    font-size: 15px;
+    color: var(--text);
+    line-height: 1.6;
+  }
+
+  .description-text {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #ccc;
+  }
+
+  .footer {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 12px;
+    color: #555;
+    letter-spacing: 2px;
+  }
+
+  @media (max-width: 600px) {
+    .page-title { font-size: 24px; }
+    .info-row { flex-direction: column; gap: 4px; }
+    .info-label { width: auto; }
+    .info-section { padding: 20px 16px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page-container">
+  <nav class="nav-bar">
+    <a href="index.html" class="nav-brand">
+      <img src="logo.jpg" alt="JOKER">
+      <span>MYSTERY BOUNTY</span>
+    </a>
+    <a href="index.html" class="nav-back">BACK</a>
+  </nav>
+
+  <div class="page-title">会社概要</div>
+  <div class="page-subtitle">COMPANY</div>
+
+  <div class="info-section">
+    <h2>基本情報</h2>
+    <div class="info-table">
+      <div class="info-row">
+        <div class="info-label">会社名</div>
+        <div class="info-value">JOKER MYSTERY BOUNTY 運営事務局</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">所在地</div>
+        <div class="info-value">〒150-0001<br>東京都渋谷区神宮前1-1-1</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">設立</div>
+        <div class="info-value">2024年</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">代表者</div>
+        <div class="info-value">代表 山田 太郎</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">事業内容</div>
+        <div class="info-value">ポーカーイベントの企画・運営<br>ミステリーバウンティトーナメントの開催</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">メール</div>
+        <div class="info-value">info@joker-mysterybounty.com</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="info-section">
+    <h2>事業概要</h2>
+    <p class="description-text">
+      JOKER MYSTERY BOUNTY は、エキサイティングなポーカートーナメント体験を提供するイベント運営チームです。
+      独自のミステリーバウンティルーレットシステムにより、プレイヤーに公平でスリリングな賞金抽選を実現しています。
+    </p>
+  </div>
+
+  <div class="footer">
+    &copy; 2024 JOKER MYSTERY BOUNTY
+  </div>
+</div>
+
+</body>
+</html>

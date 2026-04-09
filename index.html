@@ -142,6 +142,16 @@
   }
   .start-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(201,168,76,0.3); }
 
+  .company-link {
+    margin-top: 40px;
+    font-size: 13px;
+    color: var(--gold-dark);
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: color 0.2s;
+  }
+  .company-link:hover { color: var(--gold); }
+
   /* ===== ROULETTE SCREEN ===== */
   #roulette-screen {
     display: none;
@@ -485,6 +495,8 @@
   </div>
 
   <button class="start-btn" onclick="startRoulette()">START</button>
+
+  <a href="company.html" class="company-link">会社概要</a>
 </div>
 
 <!-- ROULETTE SCREEN -->
